@@ -11,7 +11,7 @@
   <remove-project path="vendor/hecker/floral/suite" optional="true" />
   <project name="its-hecker/heckeros-floral-devicetree" path="device/google/coral" remote="floral-github" revision="df8a1e64fc854158ddc4ed773a14f95e6455d310" upstream="refs/heads/cnb_latest_stable" dest-branch="cnb_latest_stable" />
   <project name="its-hecker/heckeros-coral-vendor" path="vendor/google/coral" remote="floral-github" revision="e5dbd92c40314ec1c17eab7887c7c13a5e87fa0c" upstream="refs/heads/cnb_latest_stable" dest-branch="cnb_latest_stable" />
-  <project name="its-hecker/heckeros-floral-kernel" path="kernel/google/msm-4.14" remote="floral-github" revision="73ede50b7eb81b081a314be06f4fe89fc742946f" upstream="refs/heads/cnb_latest_stable" dest-branch="cnb_latest_stable" sync-s="true" />
+  <project name="its-hecker/heckeros-floral-kernel" path="kernel/google/msm-4.14" remote="floral-github" revision="dd6632bf7b451702869ab160914388318e9d8ccb" upstream="refs/heads/cnb_latest_stable" dest-branch="cnb_latest_stable" sync-s="true" />
   <project name="LineageOS/android_packages_apps_ElmyraService" path="packages/apps/ElmyraService" remote="floral-github" revision="baab2beb7165caef27b4ee235641775e9d189acc" upstream="refs/heads/lineage-24.0" />
   <project name="its-hecker/vendor_lunaris_dolby" path="vendor/lunaris/dolby" remote="floral-github" revision="544e6271c955e2bf450c8481ac1e71551cb5a800" upstream="refs/heads/cnb_latest_stable" dest-branch="cnb_latest_stable" />
   <project name="its-hecker/floral-motionsense-plugin" path="vendor/hecker/floral/motionsense" remote="floral-github" revision="8c14ea2952305004a658ed0506e39f0b5b1e3c58" upstream="refs/heads/fix/xda-improvements-20261108" dest-branch="fix/xda-improvements-20261108" />
